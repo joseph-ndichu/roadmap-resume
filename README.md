@@ -11,3 +11,4 @@ A collection of frontend practice projects built following [roadmap.sh](https://
 | **Pricing Comparison Table** | [View Code](./Pricing-Comparison-Table/) | [roadmap.sh](https://roadmap.sh/projects/pricing-comparison-table) |
 | **Blog Post Page** | [View Code](./Blog-Post-Page/) | [roadmap.sh](https://roadmap.sh/projects/blog-post-page) |
 | **Contact Form** | [View Code](./Contact-Form/) | [roadmap.sh](https://roadmap.sh/projects/contact-form) |
+| **Photo Showcase** | [View Code](./Photo-Showcase/) | [roadmap.sh](https://roadmap.sh/projects/photo-showcase) |
