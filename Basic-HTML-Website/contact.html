@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Page</title>
+    <meta name="description" content="This is Joseph Ndichu's Portfolio, who's a Frontend Developer.
+    On this page, you will find projects, articles, work experience and education, and his contacts.">
+    <meta name="author" content="Joseph Ndichu">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.example.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Your Name">
+    <meta property="og:title" content="Home | Joseph Ndichu, Frontend Developer">
+    <meta property="og:description" content="This is Joseph Ndichu's Portfolio, who's a Frontend Developer.
+    On this page, you will find projects, articles, work experience and education, and his contacts.">
+    <meta property="og:url" content="https://www.example.com/">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Joseph Ndichu Frontend Developer">
+    <meta name="twitter:description" content="This is Joseph Ndichu's Portfolio, who's a Frontend Developer.
+    On this page, you will find projects, articles, work experience and education, and his contacts.">
+  </head>
+  <body>
+    <main>
+      <h1>Contact</h1>
+      <p>Have a question, an idea, or a project in mind? Send me a message.</p>
+
+      <section aria-labelledby="form">
+        <h2 id="form">Send a message</h2>
+        <form action="/signup" method="post">
+          <fieldset>
+            <legend>Enter Your details</legend>
+            <p>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </p>
+            <p>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Enter Your message</legend>
+            <p>
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required>
+            </p>
+            <p>
+              <label for="topic">Ask me a question about?</label>
+              <select id="topic" name="topic">
+                <option value="">Choose an option</option>
+                <option value="project">A project</option>
+                <option value="article">An article</option>
+                <option value="job">A job opportunity</option>
+                <option value="other">Something else</option>
+              </select>
+            </p>
+            <p>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </p>
+            <p>
+              <input type="checkbox" id="copy" name="copy" value="yes">
+              <label for="copy">Email me a copy of my message</label>
+            </p>
+          </fieldset>
+
+          <p><button type="submit">Send message</button></p>
+        </form>
+      </section>
+
+      <section aria-labelledby="details">
+        <h2 id="details">Other ways to reach me</h2>
+        <address>
+          <p>Email: <a href="mailto:ndichujoseph591@gmail.com">ndichujoseph591@gmail.com</a></p>
+          <p>Based in: Nairobi, Kenya</p>
+        </address>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; all rights reserved 2026</p>
+    </footer>
+</body>
+</html>
